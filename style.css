@@ -359,3 +359,8 @@ footer {
 }
 
 }
+
+/* Keep the face inside the circle */
+.profile img {
+    object-position: center top;
+}
